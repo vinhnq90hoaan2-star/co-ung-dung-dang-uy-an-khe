@@ -1,0 +1,28 @@
+{
+  "name": "co-ung-dung-dang-uy-an-khe",
+  "version": "1.0.0",
+  "description": "MVP Cổng ứng dụng Đảng ủy phường An Khê - Tp Đà Nẵng deploy trên Netlify với Netlify Functions và tích hợp Coze.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "netlify dev",
+    "start": "netlify dev",
+    "serve": "npx serve public",
+    "build": "echo \"Static site - khong can build\""
+  },
+  "keywords": [
+    "netlify",
+    "serverless",
+    "coze",
+    "mvp",
+    "hanh-chinh-cong"
+  ],
+  "author": "OpenAI",
+  "license": "MIT",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.38.1",
+    "serve": "^14.2.4"
+  }
+}
